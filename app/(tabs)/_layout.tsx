@@ -1,8 +1,10 @@
-import { Redirect, Tabs } from 'expo-router';
+import { Redirect, Tabs, Link } from 'expo-router';
 import FontAwesome from '@expo/vector-icons/FontAwesome';
 import Feather from '@expo/vector-icons/Feather';
 import { theme } from '@/theme';
 import { useUserStore } from '../../store/userStore';
+import AntDesign from '@expo/vector-icons/AntDesign';
+import { Pressable } from 'react-native';
 
 export default function Layout() {
   const hasFinishedOnboarding = useUserStore(
@@ -22,6 +24,17 @@ export default function Layout() {
             <FontAwesome name="home" size={size} color={color} />
           ),
           tabBarShowLabel: false,
+          // headerRight: () => (
+          //   <Link href="/NewTrip" asChild>
+          //     <Pressable hitSlop={20} style={{ marginRight: 18 }}>
+          //       <AntDesign
+          //         name="pluscircleo"
+          //         size={24}
+          //         color={theme.colorGreen}
+          //       />
+          //     </Pressable>
+          //   </Link>
+          // ),
         }}
       />
       <Tabs.Screen

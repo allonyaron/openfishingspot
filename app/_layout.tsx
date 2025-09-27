@@ -11,8 +11,14 @@ export default function Layout() {
         name="onboarding"
         options={{
           headerShown: false,
-          presentation: 'modal',
           animation: 'fade',
+        }}
+      />
+      <Stack.Screen
+        name="NewTrip"
+        options={{
+          presentation: 'modal',
+          title: 'New Trip',
         }}
       />
     </Stack>

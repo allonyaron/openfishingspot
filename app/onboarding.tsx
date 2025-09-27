@@ -1,11 +1,11 @@
-import { Image, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import { theme } from '@/theme';
 import { useUserStore } from '@/store/userStore';
 import { useRouter } from 'expo-router';
 import { OpenFishingButton } from '@/components/OpenFishingButton';
 import { LinearGradient } from 'expo-linear-gradient';
 import { StatusBar } from 'expo-status-bar';
-import { OpenFishingImage } from '@/components/OpenFIshingImage';
+import { OpenFishingImage } from '@/components/OpenFishingImage';
 
 export default function OnboardingScreen() {
   const router = useRouter();
