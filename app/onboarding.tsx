@@ -1,11 +1,11 @@
-import { StyleSheet, Text, View } from 'react-native';
-import { theme } from '@/theme';
-import { useUserStore } from '@/store/userStore';
-import { useRouter } from 'expo-router';
-import { OpenFishingButton } from '@/components/OpenFishingButton';
-import { LinearGradient } from 'expo-linear-gradient';
-import { StatusBar } from 'expo-status-bar';
-import { OpenFishingImage } from '@/components/OpenFishingImage';
+import { StyleSheet, Text, View } from "react-native";
+import { theme } from "@/theme";
+import { useUserStore } from "@/store/userStore";
+import { useRouter } from "expo-router";
+import { OpenFishingButton } from "@/components/OpenFishingButton";
+import { LinearGradient } from "expo-linear-gradient";
+import { StatusBar } from "expo-status-bar";
+import { OpenFishingImage } from "@/components/OpenFishingImage";
 
 export default function OnboardingScreen() {
   const router = useRouter();
@@ -13,7 +13,7 @@ export default function OnboardingScreen() {
 
   const handlePress = () => {
     toggleHasOnboarded();
-    router.replace('/');
+    router.replace("/");
   };
   return (
     <LinearGradient
@@ -36,20 +36,20 @@ export default function OnboardingScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: 'space-evenly',
-    alignItems: 'center',
+    justifyContent: "space-evenly",
+    alignItems: "center",
     backgroundColor: theme.colorWhite,
   },
   heading: {
     fontSize: 42,
     color: theme.colorWhite,
-    fontWeight: 'bold',
+    fontWeight: "bold",
     marginBottom: 12,
-    textAlign: 'center',
+    textAlign: "center",
   },
   tagline: {
     fontSize: 24,
     color: theme.colorWhite,
-    textAlign: 'center',
+    textAlign: "center",
   },
 });

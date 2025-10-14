@@ -1,6 +1,6 @@
-import { theme } from '@/theme';
-import { StyleSheet, Text, Pressable, Platform } from 'react-native';
-import * as Haptics from 'expo-haptics';
+import { theme } from "@/theme";
+import { StyleSheet, Text, Pressable, Platform } from "react-native";
+import * as Haptics from "expo-haptics";
 
 type Props = {
   title: string;
@@ -9,7 +9,7 @@ type Props = {
 
 export function OpenFishingButton({ title, onPress }: Props) {
   const handlePress = () => {
-    if (Platform.OS !== 'web') {
+    if (Platform.OS !== "web") {
       Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
     }
     onPress();
@@ -31,9 +31,9 @@ export function OpenFishingButton({ title, onPress }: Props) {
 
 const styles = StyleSheet.create({
   text: {
-    color: 'white',
+    color: "white",
     fontSize: 18,
-    fontWeight: 'bold',
+    fontWeight: "bold",
   },
   button: {
     paddingHorizontal: 18,

@@ -1,10 +1,10 @@
-import { Text, StyleSheet, TextInput, Alert, View } from 'react-native';
-import { theme } from '@/theme';
-import { OpenFishingButton } from '@/components/OpenFishingButton';
-import { useState } from 'react';
-import { OpenFishingImage } from '@/components/OpenFishingImage';
-import { KeyboardAwareScrollView } from 'react-native-keyboard-aware-scroll-view';
-import { useLocalSearchParams } from 'expo-router';
+import { Text, StyleSheet, TextInput, Alert, View } from "react-native";
+import { theme } from "@/theme";
+import { OpenFishingButton } from "@/components/OpenFishingButton";
+import { useState } from "react";
+import { OpenFishingImage } from "@/components/OpenFishingImage";
+import { KeyboardAwareScrollView } from "react-native-keyboard-aware-scroll-view";
+import { useLocalSearchParams } from "expo-router";
 
 export default function NewTrip() {
   const { date } = useLocalSearchParams();
@@ -13,24 +13,24 @@ export default function NewTrip() {
 
   const handleSubmit = () => {
     if (!name) {
-      return Alert.alert('Validation Error', 'Give your plant a name');
+      return Alert.alert("Validation Error", "Give your plant a name");
     }
 
     if (!days) {
       return Alert.alert(
-        'Validation Error',
-        `How often does ${name} need to be watered?`
+        "Validation Error",
+        `How often does ${name} need to be watered?`,
       );
     }
 
     if (Number.isNaN(Number(days))) {
       return Alert.alert(
-        'Validation Error',
-        'Watering frequency must be a be a number'
+        "Validation Error",
+        "Watering frequency must be a be a number",
       );
     }
 
-    console.log('Adding plant', name, days);
+    console.log("Adding plant", name, days);
   };
 
   return (
@@ -119,6 +119,6 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   centered: {
-    alignItems: 'center',
+    alignItems: "center",
   },
 });

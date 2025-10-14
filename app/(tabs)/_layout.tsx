@@ -1,14 +1,14 @@
-import { Redirect, Tabs, Link } from 'expo-router';
-import FontAwesome from '@expo/vector-icons/FontAwesome';
-import Feather from '@expo/vector-icons/Feather';
-import { theme } from '@/theme';
-import { useUserStore } from '../../store/userStore';
-import AntDesign from '@expo/vector-icons/AntDesign';
-import { Pressable } from 'react-native';
+import { Redirect, Tabs, Link } from "expo-router";
+import FontAwesome from "@expo/vector-icons/FontAwesome";
+import Feather from "@expo/vector-icons/Feather";
+import { theme } from "@/theme";
+import { useUserStore } from "../../store/userStore";
+import AntDesign from "@expo/vector-icons/AntDesign";
+import { Pressable } from "react-native";
 
 export default function Layout() {
   const hasFinishedOnboarding = useUserStore(
-    (state) => state.hasFinishedOnboarding
+    (state) => state.hasFinishedOnboarding,
   );
   if (!hasFinishedOnboarding) {
     return <Redirect href="/onboarding" />;
@@ -19,7 +19,7 @@ export default function Layout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Home',
+          title: "Home",
           tabBarIcon: ({ size, color }) => (
             <FontAwesome name="home" size={size} color={color} />
           ),
@@ -40,7 +40,7 @@ export default function Layout() {
       <Tabs.Screen
         name="profile"
         options={{
-          title: 'Profile',
+          title: "Profile",
           tabBarIcon: ({ size, color }) => (
             <Feather name="user" size={size} color={color} />
           ),
@@ -50,7 +50,7 @@ export default function Layout() {
       <Tabs.Screen
         name="calendar"
         options={{
-          title: 'Calendar',
+          title: "Calendar",
           tabBarIcon: ({ size, color }) => (
             <FontAwesome name="calendar" size={size} color={color} />
           ),

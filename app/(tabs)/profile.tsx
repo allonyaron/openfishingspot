@@ -1,7 +1,7 @@
-import { View, StyleSheet, Button } from 'react-native';
-import { theme } from '@/theme';
-import { useUserStore } from '@/store/userStore';
-import { OpenFishingButton } from '@/components/OpenFishingButton';
+import { View, StyleSheet, Button } from "react-native";
+import { theme } from "@/theme";
+import { useUserStore } from "@/store/userStore";
+import { OpenFishingButton } from "@/components/OpenFishingButton";
 
 export default function ProfileScreen() {
   const toggleHasOnboarded = useUserStore((store) => store.toggleHasOnboarded);
@@ -18,8 +18,8 @@ export default function ProfileScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
+    justifyContent: "center",
+    alignItems: "center",
     backgroundColor: theme.colorWhite,
   },
   text: {

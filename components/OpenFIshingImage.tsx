@@ -1,4 +1,4 @@
-import { Image, useWindowDimensions } from 'react-native';
+import { Image, useWindowDimensions } from "react-native";
 
 export function OpenFishingImage() {
   const { width } = useWindowDimensions();
@@ -7,7 +7,7 @@ export function OpenFishingImage() {
 
   return (
     <Image
-      source={require('@/assets/newopenfishing.png')}
+      source={require("@/assets/newopenfishing.png")}
       style={{ width: imageSize, height: imageSize }}
     />
   );

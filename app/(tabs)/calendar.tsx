@@ -1,7 +1,7 @@
-import { useState } from 'react';
-import { Text, View, StyleSheet } from 'react-native';
-import CalendarPicker from 'react-native-calendar-picker';
-import { useRouter } from 'expo-router';
+import { useState } from "react";
+import { Text, View, StyleSheet } from "react-native";
+import CalendarPicker from "react-native-calendar-picker";
+import { useRouter } from "expo-router";
 
 export default function CalendarScreen() {
   const [selectedStartDate, setSelectedStartDate] = useState<
@@ -14,7 +14,7 @@ export default function CalendarScreen() {
     setSelectedStartDate(date);
     if (date) {
       router.push({
-        pathname: '/NewTrip',
+        pathname: "/NewTrip",
         params: { date: date.toDateString() },
       });
     }
@@ -26,7 +26,7 @@ export default function CalendarScreen() {
       <View>
         <Text>
           SELECTED DATE:
-          {selectedStartDate ? selectedStartDate.toDateString() : ''}
+          {selectedStartDate ? selectedStartDate.toDateString() : ""}
         </Text>
       </View>
     </View>
@@ -36,9 +36,9 @@ export default function CalendarScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: '#fff',
+    justifyContent: "center",
+    alignItems: "center",
+    backgroundColor: "#fff",
   },
   text: {
     fontSize: 24,
